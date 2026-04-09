@@ -1,0 +1,9 @@
+.env
+.git
+.claude
+venv
+__pycache__
+**/__pycache__
+*.pyc
+*.pyo
+allowed_users.json
